@@ -9,7 +9,7 @@
 ## 🧠 Sobre mim
 
 - 👀 Interessado em **espaço, filosofia e programação**  
-- 🌱 Domínio **Java, JavaScript, MERN, PHP, React Native, AI**  
+- 🌱 Domínio **Java, JavaScript, MERN, React Native, AI**  
 - ❤️ **Ruby on Rails** sempre no meu coração, boa experiência com **PHP** e amor por Java+Spring
 - 📱 Mobile e comunicação
 - 💼 **ERP, CRM, Estoque, Área Pública, Médica e Financeira**
